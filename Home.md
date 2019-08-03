@@ -37,13 +37,30 @@ dgg_sort(arr, n, pos1, pos2):
             if arr[pos2-2] > arr[pos2-1]:
                 swap(arr[pos2-2], arr[pos2-1]);
 
+    // n is odd
     else:
 
         if n == 3:
-            if arr[pos1] <= arr[1]:
-                if arr[1] <= arr[2]:
+            if arr[pos1] <= arr[pos1+1]:
+                if arr[pos1+1] <= arr[pos2]:
                     return;
+                else:
+                    swap(arr[pos1+1], arr[pos2]);
 
-swap(arr[0], arr[1]);
-            return;
+                    if arr[pos1] > arr[pos1+1]:
+                        swap(arr[pos1], arr[pos1+1]);
+
+                    return;
+        else:
+            swap(arr[pos1], arr[pos1+1]);
+
+            if arr[pos1+1] <= arr[pos2]:
+                return;
+            else:
+                swap(arr[pos1+1], arr[pos2]);
+
+                if arr[pos1] > arr[pos1+1]:
+                    swap(arr[pos1], arr[pos1+1]);
+
+                return;
 ```
