@@ -45,7 +45,7 @@ dgg_sort(arr, n, pos1, pos2):
             return;
 
         // compare arr[pos1] with arr[pos2], arr[pos1+1] with arr[pos2-1] and so on, and replace if the first is higher than the second; the number in the middle is not compared
-        rainbow_odd(arr, pos1, pos2);
+        rainbow_odd();
 
         // recursive call on the first half numbers of the array (left)
         dgg_sort();
