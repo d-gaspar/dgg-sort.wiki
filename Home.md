@@ -57,7 +57,7 @@ dgg_sort(arr, n, pos1, pos2):
         rainbow_odd();
 
         if n > 5:
-            if n > 6:
+            if n > 7:
 
                 // recursive call on the first half numbers of the array, except for the first two (left)
                 dgg_sort();
