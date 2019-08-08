@@ -1,4 +1,4 @@
-# Pseudocode
+# Dgg sort - Pseudocode
 
 ```
 // initial values must be: n=length(arr); pos1=0; pos2=n-1;
@@ -80,4 +80,10 @@ dgg_sort(arr, n, pos1, pos2):
             -> bubble middle value to right;
    
     return;
+```
+
+# Quick bubble sort - Pseudocode
+
+```
+
 ```
